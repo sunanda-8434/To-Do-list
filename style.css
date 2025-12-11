@@ -1,0 +1,39 @@
+.sub-item-link {
+  text-decoration: none;
+  color: darkblue; /* base color of your choice */
+}
+
+/* Visited links */
+.sub-item-link:visited {
+  color: purple; /* color after visiting */
+}
+
+/* Hover effect */
+.sub-item-link:hover {
+  color: orange; /* color when hovered */
+}
+
+/* Focus effect */
+.sub-item-link:focus {
+  outline: 2px solid red; /* colored outline when focused */
+}
+
+/* Active (clicked) state */
+.sub-item-link:active {
+  color: green; /* color when clicked */
+}
+
+/* Optional styling for list */
+.todo-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.todo-list li {
+  margin-bottom: 15px;
+}
+
+.sub-item {
+  list-style-type: circle;
+  margin-left: 20px;
+}
